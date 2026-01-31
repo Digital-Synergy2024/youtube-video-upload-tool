@@ -1,0 +1,134 @@
+# ============================================
+# YouTube Pro Uploader - Git Ignore
+# ============================================
+
+# ===================
+# Python
+# ===================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ===================
+# Virtual Environments
+# ===================
+venv/
+ENV/
+env/
+.venv/
+.env/
+virtualenv/
+
+# ===================
+# Build Artifacts
+# ===================
+build/
+dist/
+*.spec
+*.exe
+*.dll
+*.so
+*.dylib
+*.manifest
+
+# ===================
+# Credentials & Secrets
+# NEVER upload these!
+# ===================
+credentials/token.pickle
+credentials/client_secrets.json
+credentials/client_secret.json
+*.pickle
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ===================
+# IDE & Editor
+# ===================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# ===================
+# OS Generated
+# ===================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ===================
+# Logs
+# ===================
+logs/
+*.log
+
+# ===================
+# User Data (Generated at runtime)
+# ===================
+user_config.json
+templates.json
+
+# ===================
+# Test/Media Files
+# ===================
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.flv
+*.wmv
+*.m4v
+
+# Images (except screenshots and assets)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+!screenshots/*.png
+!screenshots/*.jpg
+!screenshots/*.gif
+!assets/*.ico
+!assets/*.png
+
+# ===================
+# Temporary Files
+# ===================
+*.tmp
+*.temp
+*.bak
+*.cache
+.cache/
+
+# ===================
+# GitHub Copilot / AppMod
+# ===================
+.github/appmod/
